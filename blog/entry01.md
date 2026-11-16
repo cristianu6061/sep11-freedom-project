@@ -1,7 +1,8 @@
 # Entry 1
-##### X/X/XX
+##### 11/15/26
 
-Text
+## Content 
+For my project, I have decided to use Kaboom. 
 
 [Next](entry02.md)
 
