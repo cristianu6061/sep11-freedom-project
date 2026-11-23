@@ -20,6 +20,27 @@ This would set the camera to look at another part of the world.
 * I decided to switch to kaboom.
 * I first decided to look at the kaboom tutorial. In this tutorial, I saw a 
 
+### 11/21/26:
+* I learned how to create sprites in kaboom. I tried this in my ide, specifically the kaboom-tinkering.html file. 
+* When I was making the sprite, it wouldn't pop up no matter what I tried, but then I realized I had to actually get an image of the sprite. 
+* I used <a href ="https://kaboomjs.com/play?example=add"> Kaboom Playground</a> to look at the code and find out what was missing. 
+
+  The final code was: 
+  ``` JS
+          kaboom()
+            loadSprite("burger", "sprites/burger.png")
+
+            const player = add([
+	sprite("burger"),   
+	pos(120, 80),     
+	rotate(0),        
+	anchor("center"), 
+        ])
+  ```
+It's still pretty messy, but this is what it looked like:
+<img src="imgs/LL3.png" alt="alternatetext">
+
+
 
 <!-- 
 * Links you used today (websites, videos, etc)
