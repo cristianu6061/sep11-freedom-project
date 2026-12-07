@@ -42,7 +42,9 @@ It's still pretty messy, but this is what it looked like:
 
 ### 11/28/26
 * I learned how to make a sprite move in kaboom.
-* 
+
+### 12/5/26
+* I learned how to make obstacles in Kaboom. 
 
 
 
