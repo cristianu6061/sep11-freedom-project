@@ -45,7 +45,8 @@ It's still pretty messy, but this is what it looked like:
 
 ### 12/5/26
 * I learned how to make obstacles in Kaboom. 
-
+* I first started with the kaboom template. I then saw how to make obstacles with the kaboom playground.
+* I added 
 
 
 <!-- 
