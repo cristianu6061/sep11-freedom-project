@@ -32,8 +32,16 @@
             // JS
             kaboom()
                 scale(2); 
-            loadSprite("grass", "/sprites/grass.png")
+            loadSprite("car", "/sprites/car.png")
             
+            add([
+	sprite("car"),
+	pos(center()),
+	area(),
+	body({ isStatic: true }),
+	"car",
+])
+
         </script>
     </body>
 </html>
