@@ -40,8 +40,11 @@ This would set the camera to look at another part of the world.
 It's still pretty messy, but this is what it looked like:
 <img src="imgs/LL3.png" alt="alternatetext">
 
- 
- ### 11/23/26
+### 11/28/26
+* I learned how to make a sprite move in kaboom.
+* I f
+
+
 
 <!-- 
 * Links you used today (websites, videos, etc)
